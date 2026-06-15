@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "com.example.moneyfy.app-debug-39:/layout_item_category.xml.flat",
+        "source": "com.example.moneyfy.app-main-41:/layout/item_category.xml"
+    },
+    {
+        "merged": "com.example.moneyfy.app-debug-39:/layout_activity_category.xml.flat",
+        "source": "com.example.moneyfy.app-main-41:/layout/activity_category.xml"
+    },
+    {
+        "merged": "com.example.moneyfy.app-debug-39:/layout_activity_add_expense.xml.flat",
+        "source": "com.example.moneyfy.app-main-41:/layout/activity_add_expense.xml"
+    },
+    {
+        "merged": "com.example.moneyfy.app-debug-39:/drawable_round_primary.xml.flat",
+        "source": "com.example.moneyfy.app-main-41:/drawable/round_primary.xml"
+    },
+    {
+        "merged": "com.example.moneyfy.app-debug-39:/layout_item_report.xml.flat",
+        "source": "com.example.moneyfy.app-main-41:/layout/item_report.xml"
+    },
+    {
+        "merged": "com.example.moneyfy.app-debug-39:/drawable_ic_moneyfy_logo.xml.flat",
+        "source": "com.example.moneyfy.app-main-41:/drawable/ic_moneyfy_logo.xml"
+    },
+    {
+        "merged": "com.example.moneyfy.app-debug-39:/drawable_round_accent.xml.flat",
+        "source": "com.example.moneyfy.app-main-41:/drawable/round_accent.xml"
+    },
+    {
+        "merged": "com.example.moneyfy.app-debug-39:/layout_activity_expense_list.xml.flat",
+        "source": "com.example.moneyfy.app-main-41:/layout/activity_expense_list.xml"
+    },
+    {
+        "merged": "com.example.moneyfy.app-debug-39:/layout_activity_dashboard.xml.flat",
+        "source": "com.example.moneyfy.app-main-41:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.example.moneyfy.app-debug-39:/layout_activity_report.xml.flat",
+        "source": "com.example.moneyfy.app-main-41:/layout/activity_report.xml"
+    },
+    {
+        "merged": "com.example.moneyfy.app-debug-39:/layout_activity_budget_goal.xml.flat",
+        "source": "com.example.moneyfy.app-main-41:/layout/activity_budget_goal.xml"
+    },
+    {
+        "merged": "com.example.moneyfy.app-debug-39:/layout_item_expense.xml.flat",
+        "source": "com.example.moneyfy.app-main-41:/layout/item_expense.xml"
+    },
+    {
+        "merged": "com.example.moneyfy.app-debug-39:/layout_activity_welcome.xml.flat",
+        "source": "com.example.moneyfy.app-main-41:/layout/activity_welcome.xml"
+    },
+    {
+        "merged": "com.example.moneyfy.app-debug-39:/drawable_card_bg.xml.flat",
+        "source": "com.example.moneyfy.app-main-41:/drawable/card_bg.xml"
+    },
+    {
+        "merged": "com.example.moneyfy.app-debug-39:/layout_activity_login.xml.flat",
+        "source": "com.example.moneyfy.app-main-41:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.moneyfy.app-debug-39:/layout_activity_signup.xml.flat",
+        "source": "com.example.moneyfy.app-main-41:/layout/activity_signup.xml"
+    }
+]

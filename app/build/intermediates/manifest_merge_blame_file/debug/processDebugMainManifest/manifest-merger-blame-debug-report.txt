@@ -1,0 +1,178 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.moneyfy"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <permission
+11-->[androidx.core:core:1.15.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\d6a2c92bf106af866600953754d35217\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+12        android:name="com.example.moneyfy.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.15.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\d6a2c92bf106af866600953754d35217\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.15.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\d6a2c92bf106af866600953754d35217\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.example.moneyfy.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.15.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\d6a2c92bf106af866600953754d35217\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.15.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\d6a2c92bf106af866600953754d35217\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:2:5-17:19
+18        android:allowBackup="true"
+18-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:2:18-44
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.15.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\d6a2c92bf106af866600953754d35217\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+22        android:icon="@drawable/ic_moneyfy_logo"
+22-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:2:45-85
+23        android:label="Moneyfy"
+23-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:2:86-109
+24        android:theme="@style/Theme.Moneyfy" >
+24-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:2:110-146
+25        <activity
+25-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:3:9-80
+26            android:name="com.example.moneyfy.ui.ReportActivity"
+26-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:3:19-52
+27            android:exported="false" />
+27-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:3:53-77
+28        <activity
+28-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:4:9-84
+29            android:name="com.example.moneyfy.ui.BudgetGoalActivity"
+29-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:4:19-56
+30            android:exported="false" />
+30-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:4:57-81
+31        <activity
+31-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:5:9-85
+32            android:name="com.example.moneyfy.ui.ExpenseListActivity"
+32-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:5:19-57
+33            android:exported="false" />
+33-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:5:58-82
+34        <activity
+34-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:6:9-84
+35            android:name="com.example.moneyfy.ui.AddExpenseActivity"
+35-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:6:19-56
+36            android:exported="false" />
+36-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:6:57-81
+37        <activity
+37-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:7:9-82
+38            android:name="com.example.moneyfy.ui.CategoryActivity"
+38-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:7:19-54
+39            android:exported="false" />
+39-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:7:55-79
+40        <activity
+40-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:8:9-83
+41            android:name="com.example.moneyfy.ui.DashboardActivity"
+41-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:8:19-55
+42            android:exported="false" />
+42-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:8:56-80
+43        <activity
+43-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:9:9-80
+44            android:name="com.example.moneyfy.ui.SignUpActivity"
+44-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:9:19-52
+45            android:exported="false" />
+45-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:9:53-77
+46        <activity
+46-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:10:9-79
+47            android:name="com.example.moneyfy.ui.LoginActivity"
+47-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:10:19-51
+48            android:exported="false" />
+48-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:10:52-76
+49        <activity
+49-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:11:9-16:20
+50            android:name="com.example.moneyfy.ui.WelcomeActivity"
+50-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:11:19-53
+51            android:exported="true" >
+51-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:11:54-77
+52            <intent-filter>
+52-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:12:13-15:29
+53                <action android:name="android.intent.action.MAIN" />
+53-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:13:17-69
+53-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:13:25-66
+54
+55                <category android:name="android.intent.category.LAUNCHER" />
+55-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:14:17-77
+55-->C:\Users\adivh\Downloads\Moneyfy_Final_POE_UserSpecific_GraphFixed\app\src\main\AndroidManifest.xml:14:27-74
+56            </intent-filter>
+57        </activity>
+58
+59        <provider
+59-->[androidx.emoji2:emoji2:1.3.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\46314e17f3efa0ab0dbfa6f97005712b\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+60            android:name="androidx.startup.InitializationProvider"
+60-->[androidx.emoji2:emoji2:1.3.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\46314e17f3efa0ab0dbfa6f97005712b\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+61            android:authorities="com.example.moneyfy.androidx-startup"
+61-->[androidx.emoji2:emoji2:1.3.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\46314e17f3efa0ab0dbfa6f97005712b\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+62            android:exported="false" >
+62-->[androidx.emoji2:emoji2:1.3.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\46314e17f3efa0ab0dbfa6f97005712b\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+63            <meta-data
+63-->[androidx.emoji2:emoji2:1.3.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\46314e17f3efa0ab0dbfa6f97005712b\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+64                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+64-->[androidx.emoji2:emoji2:1.3.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\46314e17f3efa0ab0dbfa6f97005712b\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+65                android:value="androidx.startup" />
+65-->[androidx.emoji2:emoji2:1.3.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\46314e17f3efa0ab0dbfa6f97005712b\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+66            <meta-data
+66-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\adivh\.gradle\caches\9.0.0\transforms\ee3df32a9c92f8e5162fdc0f67c09150\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+67                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+67-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\adivh\.gradle\caches\9.0.0\transforms\ee3df32a9c92f8e5162fdc0f67c09150\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+68                android:value="androidx.startup" />
+68-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\adivh\.gradle\caches\9.0.0\transforms\ee3df32a9c92f8e5162fdc0f67c09150\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+69            <meta-data
+69-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+70                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+70-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+71                android:value="androidx.startup" />
+71-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+72        </provider>
+73
+74        <service
+74-->[androidx.room:room-runtime:2.6.1] C:\Users\adivh\.gradle\caches\9.0.0\transforms\a3bf205acf74ee15bf0a4bf42e4ef954\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+75            android:name="androidx.room.MultiInstanceInvalidationService"
+75-->[androidx.room:room-runtime:2.6.1] C:\Users\adivh\.gradle\caches\9.0.0\transforms\a3bf205acf74ee15bf0a4bf42e4ef954\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+76            android:directBootAware="true"
+76-->[androidx.room:room-runtime:2.6.1] C:\Users\adivh\.gradle\caches\9.0.0\transforms\a3bf205acf74ee15bf0a4bf42e4ef954\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+77            android:exported="false" />
+77-->[androidx.room:room-runtime:2.6.1] C:\Users\adivh\.gradle\caches\9.0.0\transforms\a3bf205acf74ee15bf0a4bf42e4ef954\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+78
+79        <receiver
+79-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+80            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+80-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+81            android:directBootAware="false"
+81-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+82            android:enabled="true"
+82-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+83            android:exported="true"
+83-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+84            android:permission="android.permission.DUMP" >
+84-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+85            <intent-filter>
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+86                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+87            </intent-filter>
+88            <intent-filter>
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+89                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+90            </intent-filter>
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+92                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+92-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+92-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+93            </intent-filter>
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+95                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\adivh\.gradle\caches\9.0.0\transforms\738aab3c9041eb78e2852f575abf936e\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+96            </intent-filter>
+97        </receiver>
+98    </application>
+99
+100</manifest>

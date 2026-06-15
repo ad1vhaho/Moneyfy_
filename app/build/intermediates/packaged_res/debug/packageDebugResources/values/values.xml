@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FF8A65</color>
+    <color name="bg">#F7FBF9</color>
+    <color name="card">#FFFFFF</color>
+    <color name="expense">#EF6F6C</color>
+    <color name="income">#64C18F</color>
+    <color name="muted">#7A8B85</color>
+    <color name="primary">#5E9C8B</color>
+    <color name="primary_dark">#326B5D</color>
+    <color name="text_dark">#26332F</color>
+    <style name="Theme.Moneyfy" parent="Theme.Material3.DayNight.NoActionBar">
+  <item name="colorPrimary">@color/primary</item>
+  <item name="colorSecondary">@color/accent</item>
+  <item name="android:fontFamily">sans</item>
+  <item name="android:windowLightStatusBar">true</item>
+  <item name="android:navigationBarColor">@color/bg</item>
+ </style>
+</resources>

@@ -1,0 +1,28 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg">
+ <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp">
+  <LinearLayout android:id="@+id/top" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+   <ImageView android:layout_width="42dp" android:layout_height="42dp" android:src="@drawable/ic_moneyfy_logo"/>
+   <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Moneyfy" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/text_dark" android:layout_marginLeft="10dp"/>
+  </LinearLayout>
+
+  <TextView android:id="@+id/tvTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/top" android:layout_centerHorizontal="true" android:layout_marginTop="28dp" android:text="R0.00" android:textSize="38sp" android:textStyle="bold" android:textColor="@color/expense"/>
+  <TextView android:id="@+id/tvSubtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/tvTotal" android:layout_centerHorizontal="true" android:text="Total spent" android:textColor="@color/muted"/>
+
+  <LinearLayout android:id="@+id/budgetCard" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/tvSubtitle" android:layout_marginTop="20dp" android:orientation="vertical" android:background="@drawable/card_bg" android:padding="16dp">
+   <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Budget Progress" android:textStyle="bold" android:textSize="18sp" android:textColor="@color/text_dark"/>
+   <ProgressBar android:id="@+id/progressBudget" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="18dp" android:layout_marginTop="10dp" android:max="100"/>
+   <TextView android:id="@+id/tvBudgetStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Set your budget goals" android:textColor="@color/text_dark"/>
+   <TextView android:id="@+id/tvBadge" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Badge" android:textStyle="bold" android:textColor="@color/primary_dark"/>
+   <TextView android:id="@+id/tvTip" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Spending tip" android:textColor="@color/muted"/>
+  </LinearLayout>
+
+  <GridLayout android:id="@+id/menu" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/budgetCard" android:layout_marginTop="22dp" android:columnCount="2">
+   <Button android:id="@+id/btnCategories" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:text="🏷️ Categories"/>
+   <Button android:id="@+id/btnExpenses" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:text="📋 Expenses"/>
+   <Button android:id="@+id/btnBudget" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:text="🎯 Budget"/>
+   <Button android:id="@+id/btnReports" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:text="📊 Reports"/>
+  </GridLayout>
+
+  <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@+id/fabAdd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/menu" android:layout_alignParentEnd="true" android:layout_margin="18dp" android:src="@android:drawable/ic_input_add" app:backgroundTint="@color/accent"/>
+ </RelativeLayout>
+</ScrollView>

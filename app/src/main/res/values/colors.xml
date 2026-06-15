@@ -1,0 +1,11 @@
+<resources>
+ <color name="primary">#5E9C8B</color>
+ <color name="primary_dark">#326B5D</color>
+ <color name="accent">#FF8A65</color>
+ <color name="expense">#EF6F6C</color>
+ <color name="income">#64C18F</color>
+ <color name="bg">#F7FBF9</color>
+ <color name="card">#FFFFFF</color>
+ <color name="text_dark">#26332F</color>
+ <color name="muted">#7A8B85</color>
+</resources>
