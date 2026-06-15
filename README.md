@@ -48,6 +48,18 @@ The app rewards users with badges such as Budget Starter, Consistent Logger and 
 5. Click Run.
 6. Use the app by creating an account, setting budget goals, adding expenses and opening the report screen.
 
+## Additional Features
+
+### 1. Smart Spending Tips
+The application analyses the user's spending behaviour and provides helpful financial advice based on budget usage and spending patterns.
+
+### 2. Achievement Badge System
+The application includes gamification through achievement badges:
+- Budget Starter
+- Consistent Logger
+- Budget Master
+
+Users earn badges by consistently recording expenses and staying within their budget goals.
 
 ## GitHub Actions
 
